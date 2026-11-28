@@ -1,0 +1,39 @@
+nav {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: $accent;
+  max-width: 100%;
+  margin-bottom: $standard-padding;
+  
+  ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: $accent;
+    display: flex;
+    max-width: $content-width;
+  }
+
+  .nav-header {
+    display: block;
+    color: $text-light;
+    text-decoration: none;
+    padding: 14px 16px;
+    font-weight: bold;
+    border-right-style: solid;
+    border-right-color: $border;
+    border-right-width: thin;
+  }
+
+  ul li a {
+    display: block;
+    color: $text-light;
+    text-decoration: none;
+    padding: 14px 16px;
+  }
+
+  ul li a:hover {
+    background-color: $accent-hover;
+    color: $text-light;
+  }
+}

@@ -1,0 +1,22 @@
+---
+layout: default
+title: Blog
+---
+<h1>Latest Posts</h1>
+<div class="post-list">
+    {% for post in site.posts %}
+      <article class="post-card">
+        <h2 class="post-title">
+          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        </h2>
+        <p class="post-meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">
+            {{ post.date | date: "%B %-d, %Y" }}
+          </time>
+        </p>
+        <div class="post-excerpt">
+          {{ post.content }}
+        </div>
+      </article>
+    {% endfor %}
+  </div>

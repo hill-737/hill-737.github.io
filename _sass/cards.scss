@@ -1,0 +1,24 @@
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.post-card {
+  border: 1px solid $accent;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  background-color: $code-bg;
+}
+
+.post-card .post-title,
+.post-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+  line-height: 1.3;
+}
+
+.post-meta {
+  font-style: italic;
+  color: $muted;
+}

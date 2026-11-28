@@ -1,0 +1,43 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-sans;
+  line-height: 1.65;
+  color: $text;
+  background-color: $bg;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+::selection {
+  background: rgba($accent, 0.15);
+  color: $text;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.25;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; border-bottom: 1px solid $border; padding-bottom: 0.3rem; }
+h3 { font-size: 1.25rem; }
+
+a {
+  color: $accent;
+  text-decoration: none;
+
+  &:hover {
+    color: $accent-hover;
+    text-decoration: underline;
+  }
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid $border;
+  margin: 2rem 0;
+}

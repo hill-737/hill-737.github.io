@@ -1,0 +1,95 @@
+img, video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+blockquote {
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid $accent;
+  color: $muted;
+}
+
+code {
+  font-family: $font-mono;
+  font-size: 0.9em;
+  background: $code-bg;
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+}
+
+pre {
+  background: $code-bg;
+  padding: 1rem;
+  border-radius: 6px;
+  overflow-x: auto;
+  border: 1px solid $border;
+
+  code {
+    background: none;
+    padding: 0;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+
+  th, td {
+    border: 1px solid $border;
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+  }
+
+  th {
+    background: $code-bg;
+  }
+}
+
+.left-column {
+  float: left;
+  width: 75%;
+}
+
+.main-content {
+  padding-top: 0px;
+  margin-top:0px;
+  > :first-child {
+    margin-top: 0;
+    padding-top: 0;
+  }
+}
+
+.right-column {
+  float: right;
+  width: 25%;
+  padding-left: $standard-padding;
+}
+
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+footer {
+  padding: $standard-padding;
+  text-align: center;
+  background: $code-bg;
+  margin-top: $standard-padding;
+}
+
+.socials {
+  list-style: none;
+  padding: 0;
+}
+
+/* Responsive layout - when the screen is less than 800px wide, make the two columns stack on top of each other instead of next to each other */
+@media screen and (max-width: 800px) {
+  .left-column, .right-column {
+    width: 100%;
+    padding: 0;
+  }
+}

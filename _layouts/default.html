@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>{{ page.title }}</title>
+        <link rel="stylesheet" href="/assets/css/styles.css">
+    </head>
+    <body>
+        {% include navbar.html %}
+        <div class="row">
+            <div class="left-column">
+                <div class="main-content">
+                    {{ content }}
+                </div>
+            </div>
+            <div class="right-column">
+                <div class="post-list">
+                    <div class="post-card">
+                        <h2 class="post-title">About Me</h2>
+                        <p>I am a Cyber Security Apprentice working at AWS and studying for an NCSC-certified degree at the University of the West of England. This site is a space for me to store CTF write-ups and anything else security-related that I find interesting.</p>
+                    </div>
+                    <div class="post-card">
+                        <h2 class="post-title">Get in Touch</h2>
+                        {% include socials.html %}
+                    </div>
+                </div>
+            </div>
+        </div>
+        {% include footer.html %}
+    </body>
+</html>

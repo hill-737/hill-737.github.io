@@ -1,0 +1,6 @@
+- name: LinkedIn
+  link: https://uk.linkedin.com/in/owen-hill-1a28bb405
+  icon: fa fa-linkedin-square
+- name: GitHub
+  link: https://github.com/hill-737/hill-737.github.io
+  icon: fa fa-github-square
