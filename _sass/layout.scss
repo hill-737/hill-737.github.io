@@ -90,6 +90,7 @@ footer {
 @media screen and (max-width: 800px) {
   .left-column, .right-column {
     width: 100%;
-    padding: $standard-padding;
+    padding-left: 0;
+    padding-bottom: $standard-padding;
   }
 }
