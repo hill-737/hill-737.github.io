@@ -37,7 +37,7 @@ We are prompted to explore data contained within Peter McCallister’s work VPN 
 ![Kevin's dad's decoded private key]({{ site.baseurl }}/assets/images/2026-11-28-flare-christmas-ctf-week-1-2026/working-from-paris.png)
  
 ## Not Under the Mat (200 points)
-For this final challenge, I was faced with the intimidating prospect of reverse engineering the McCallisters’ `unlock-door.exe` program which the burglars could utilise to break into the house. Working on a Mac, I wasn’t enthused by the prospect, so decided to tackle it another, sneakier way.
+For this final challenge, I was faced with the intimidating challenge of reverse engineering the McCallisters’ `unlock-door.exe` program which the burglars could utilise to break into the house. Working on a Mac, I wasn’t enthused by the prospect, so decided to tackle it another, sneakier way.
 Executable files are in a binary format, but we can still inspect them in a text editor to look for sections of text. The `strings` command is even better as it will skip any rubbish we don’t want and just output lines of text. Initially I grepped the output for the flag prefix ‘flare{‘, but this bore no results. From this, I presumed the data would be encoded somewhere and used the following command to hunt for long strings that might contain the answer.
 `strings unlock-door.exe | grep -oE '[A-Za-z0-9]{16,}'`
 The output from strings is piped into the grep command, which looks for matches of the regex (16 or more alphanumeric characters). The ‘o’ option with grep means that only the matched section is printed, rather than the whole line, and the ‘E’ option indicates we want to match a regex pattern, rather than literally looking for that pattern.
