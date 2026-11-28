@@ -5,7 +5,8 @@ date: 2026-11-28 14:00:00 +0000
 ---
 
 I participated in the first week of Flare’s Christmas CTF series. This CTF focuses on the McCallister family, reimagining the film ‘Home Alone’. Here, the burglars are cyber-criminals whose robbery is informed by information they have learnt from an info stealer that has infected the McCallister family’s computer. I found it thoroughly enjoyable, although the challenges were not particularly difficult.
-Info stealers are a type of malware that hunt for sensitive information on a machine, before exfiltrating it. This might include saved passwords and account details, bitcoin wallet or banking information, or personal documents. Infections can stem from a variety of attack vectors such as phishing, ClickFix attacks, or trojans. 
+Info stealers are a type of malware that hunt for sensitive information on a machine, before exfiltrating it. This might include saved passwords and account details, bitcoin wallet or banking information, or personal documents. Infections can stem from a variety of attack vectors such as phishing, ClickFix attacks, or trojans.
+ 
 ## Gold Star Student (50 points)
 I started by downloading and unzipping the log file to explore what was available. This first challenge was quite simple. Having been prompted to identify Kevin’s school password, I investigated `All Passwords.txt` and searched for ‘kevin’, which allowed me to identify his school account and the associated password. 
 ![Kevin's school password]({{ site.baseurl }}/assets/images/2026-11-28-flare-christmas-ctf-week-1-2026/gold-star-student.png)
