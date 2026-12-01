@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Flare Christmas CTF Week 1 2026"
-date: 2026-11-28 14:00:00 +0000
+date: 2026-11-24 18:00:00 +0000
 ---
 
 I participated in the first week of Flare’s Christmas CTF series. This CTF focuses on the McCallister family, reimagining the film ‘Home Alone’. Here, the burglars are cyber-criminals whose robbery is informed by information they have learnt from an info stealer that has infected the McCallister family’s computer. I found it thoroughly enjoyable, although the challenges were not particularly difficult.
